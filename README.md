@@ -46,10 +46,10 @@ Images are published to Docker Hub (`bfren/php`) and Quay.io (`quay.io/bfren/php
 | `phpX.Y`                      | `php8.5`          | You want the latest image for a PHP version           |
 | `phpX.Y-MAJOR`                | `php8.5-4`        | You want updates, but not breaking changes            |
 | `phpX.Y-MINOR`                | `php8.5-4.0`      | You want fixes only - **recommended for building on** |
-| `phpX.Y-VERSION`              | `php8.5-4.0.5`    | You want to pin this image exactly                    |
+| `phpX.Y-VERSION`              | `php8.5-4.0.6`    | You want to pin this image exactly                    |
 | `phpX.Y.Z`                    | `php8.5.13`       | You want an exact PHP release                         |
-| `phpX.Y.Z-VERSION`            | `php8.5.13-4.0.5` | You want to pin both                                  |
-| `latest`, `4`, `4.0`, `4.0.5` |                   | As above, on PHP 8.5                                  |
+| `phpX.Y.Z-VERSION`            | `php8.5.13-4.0.6` | You want to pin both                                  |
+| `latest`, `4`, `4.0`, `4.0.6` |                   | As above, on PHP 8.5                                  |
 
 A new `MAJOR` version means a breaking change. Before moving to one, read the [changelog](CHANGELOG.md), where each breaking change is marked **Breaking**.
 
