@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.0.9] - 2026-12-21
+
+### Changed
+
+- PHP 8.3, 8.4 and 8.5 move from Alpine 3.24 to 3.25, which has the PHP releases below. PHP 8.2 stays on Alpine 3.22.
+- Base image updated to `bfren/alpine` [4.1.2](https://github.com/bfren/docker-alpine/blob/v4.1.2/CHANGELOG.md),
+  which updates Nushell to 0.118.0 - your own Nushell scripts may need changes.
+
+### Security
+
+- PHP updated to [8.3.38](https://www.php.net/ChangeLog-8.php#8.3.38),
+  [8.4.29](https://www.php.net/ChangeLog-8.php#8.4.29) and [8.5.14](https://www.php.net/ChangeLog-8.php#8.5.14), which
+  each fix 15 vulnerabilities.
+- The PHP 8.2 images still have PHP 8.2.35, without the 12 security fixes in 8.2.36 or the 15 in 8.2.37 - when this
+  version was released, Alpine 3.22 had neither. Use PHP 8.3 or later to get them. PHP 8.2 security support ends on
+  2026-12-31.
+
 ## [4.0.8] - 2026-12-16
 
 ### Security
@@ -79,6 +96,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Images are built and published by the shared `bfren/docker` build workflow (`build.yml`), replacing the separate
   `dev.yml` and `publish.yml` workflows.
 
+[4.0.9]: https://github.com/bfren/docker-php/compare/v4.0.8...v4.0.9
 [4.0.8]: https://github.com/bfren/docker-php/compare/v4.0.7...v4.0.8
 [4.0.7]: https://github.com/bfren/docker-php/compare/v4.0.6...v4.0.7
 [4.0.6]: https://github.com/bfren/docker-php/compare/v4.0.5...v4.0.6
