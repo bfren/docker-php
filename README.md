@@ -41,15 +41,15 @@ docker run --rm -v ./:/ws quay.io/bfren/php:php8.5 -f script.php
 
 Images are published to Docker Hub (`bfren/php`) and Quay.io (`quay.io/bfren/php`) for `linux/amd64`, `linux/arm/v7` and `linux/arm64`. Tags start with the PHP version.
 
-| Tag                           | Example           | Use when                                              |
-| ----------------------------- | ----------------- | ----------------------------------------------------- |
-| `phpX.Y`                      | `php8.5`          | You want the latest image for a PHP version           |
-| `phpX.Y-MAJOR`                | `php8.5-4`        | You want updates, but not breaking changes            |
-| `phpX.Y-MINOR`                | `php8.5-4.0`      | You want fixes only - **recommended for building on** |
-| `phpX.Y-VERSION`              | `php8.5-4.0.9`    | You want to pin this image exactly                    |
-| `phpX.Y.Z`                    | `php8.5.14`       | You want an exact PHP release                         |
-| `phpX.Y.Z-VERSION`            | `php8.5.14-4.0.9` | You want to pin both                                  |
-| `latest`, `4`, `4.0`, `4.0.9` |                   | As above, on PHP 8.5                                  |
+| Tag                            | Example            | Use when                                              |
+| ------------------------------ | ------------------ | ----------------------------------------------------- |
+| `phpX.Y`                       | `php8.5`           | You want the latest image for a PHP version           |
+| `phpX.Y-MAJOR`                 | `php8.5-4`         | You want updates, but not breaking changes            |
+| `phpX.Y-MINOR`                 | `php8.5-4.0`       | You want fixes only - **recommended for building on** |
+| `phpX.Y-VERSION`               | `php8.5-4.0.10`    | You want to pin this image exactly                    |
+| `phpX.Y.Z`                     | `php8.5.14`        | You want an exact PHP release                         |
+| `phpX.Y.Z-VERSION`             | `php8.5.14-4.0.10` | You want to pin both                                  |
+| `latest`, `4`, `4.0`, `4.0.10` |                    | As above, on PHP 8.5                                  |
 
 A new `MAJOR` version means a breaking change. Before moving to one, read the [changelog](CHANGELOG.md), where each breaking change is marked **Breaking**.
 
