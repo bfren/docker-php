@@ -1,4 +1,4 @@
-FROM quay.io/bfren/alpine:alpine3.25-4.1.2
+FROM quay.io/bfren/alpine:alpine3.25-4.1.4
 
 LABEL org.opencontainers.image.source="https://github.com/bfren/docker-php"
 
